@@ -8,6 +8,7 @@ A community focused on gaming, Dungeons & Dragons, 3D printing, Wizard School ac
 
 | Document | Description |
 |----------|-------------|
+| [CHANNEL-STRUCTURE.md](CHANNEL-STRUCTURE.md) | Full accurate channel list matching Discord |
 | [ROLES-AND-PERMISSIONS.md](ROLES-AND-PERMISSIONS.md) | Community roles, colours, and permissions |
 | [BOT-SETUP.md](BOT-SETUP.md) | Bot list, setup checklist and security notes |
 | [STAFF-HANDBOOK.md](STAFF-HANDBOOK.md) | Moderator, Security Guard and Dungeon Master responsibilities |
