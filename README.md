@@ -1,108 +1,43 @@
 # The Bubbling Cauldron Server
 
-Welcome to the official GitHub repository for **The Bubbling Cauldron** Discord Server!
+Official documentation repository for **The Bubbling Cauldron** Discord Server.
 
-A cozy community space focused on gaming, Dungeons & Dragons, 3D printing, wizard school activities, and more.
+A community focused on gaming, Dungeons & Dragons, 3D printing, Wizard School activities, stock & miniatures, and friendly social chat.
 
-## About the Server
+## Quick Links
 
-**The Bubbling Cauldron** is a Discord community with a variety of channels for different interests:
+| Document | Description |
+|----------|-------------|
+| [ROLES-AND-PERMISSIONS.md](ROLES-AND-PERMISSIONS.md) | Community roles, colours, and permissions |
+| [BOT-SETUP.md](BOT-SETUP.md) | Bot list, setup checklist and security notes |
+| [STAFF-HANDBOOK.md](STAFF-HANDBOOK.md) | Moderator, Security Guard and Dungeon Master responsibilities |
+| [DND-CAMPAIGNS.md](DND-CAMPAIGNS.md) | Campaign Room structure and management |
+| [DND-ONE-SHOTS.md](DND-ONE-SHOTS.md) | Relic Recovery and other one-shot ideas |
+| [WIZARD-SCHOOL.md](WIZARD-SCHOOL.md) | Wizard School channels and activities |
+| [EVENT-PLANNING.md](EVENT-PLANNING.md) | Event organisation checklist |
+| [CHANGELOG.md](CHANGELOG.md) | Record of server and documentation changes |
 
-### Main Categories
+## Server Categories Overview
 
-#### THE ENTRANCE
-- announcements
-- rules
-- welcome
-- introductions
-- help-and-support
+| Category | Purpose |
+|----------|---------|
+| 🏰 The Entrance | Welcome, rules, announcements and support |
+| ☕ The Bubbling Cauldron | Company information and community |
+| 📦 Stock & New Arrivals | New products, miniatures and 3D prints |
+| 🍺 The Tavern | General chat, gaming and hobbies |
+| 🐉 Dungeons & Dragons | D&D discussions, events and resources |
+| 🐲 Campaign Room | Separate campaign areas |
+| 📅 Events & Activities | Community events and bookings |
+| 🪄 Wizard School | Magical activities and events |
+| 🔊 Voice Channels | Voice chat and gaming sessions |
+| 🔒 Staff Headquarters | Private staff and security coordination |
 
-#### THE BUBBLING CAULDRON
-- general
-- about-the-company
-- cafe-information
-- game-shop
-- our-venue
-- community-gallery
-- customer-feedback
+## Important Notes
 
-#### STOCK & NEW ARRIVALS
-- stock-announcements
-- miniatures-and-models
-- 3d-printed-items
-- stock-questions
-
-#### THE TAVERN
-- gaming
-- creative-corner
-- music
-- pets-and-animals
-- off-topic
-
-#### DUNGEONS & DRAGONS
-- dnd-new-stock
-- dnd-general
-- dnd-events
-- looking-for-players
-- dnd-bookings
-- character-creation
-- dnd-resources
-- dungeon-master-corner
-- looking-for-players
-- miniatures-and-painting
-- **3d-printing** (the channel shown in the screenshots)
-
-#### Campaign Room
-- airtuesh
-- chronicles-of-crogravar
-- borderlands
-- carnival-of-dreams
-
-#### EVENTS & ACTIVITIES
-- events-calendar
-- event-announcements
-- event-bookings
-- event-discussion
-- event-notifications
-
-#### WIZARD SCHOOL
-- wizard-school-information
-- potions-and-spells
-- wizard-school-events
-- wizard-school-gallery
-- wizard-school-questions
-
-#### VOICE CHANNELS
-- the-tavern
-- table-one
-- table-two
-- Campaign Room
-- wizard-classroom
-- AFK
-
-#### STAFF HEADQUARTERS
-- moderator-only
-- management
-- staff-chat
-- staff-announcements
-- event-planning
-- customer-bookings
-- moderation-logs
-- bot-commands
-- security-room
-- security-incidents
-- security-updates
-- security-shift-log
-- Security Voice Room
-
-## Featured Channel: #3d-printing
-
-The server has a dedicated **#3d-printing** channel for all things related to 3D printing, including discussions about 3D printed items, miniatures, models, and more.
-
-## Join the Community
-
-Come hang out in The Bubbling Cauldron!
+- This repository is the central documentation archive for the server.
+- Do **not** store passwords, bot tokens, private invitations, personal customer information or sensitive security details here.
+- Discord has one actual server owner account. The Moderator role can share day-to-day leadership, but it does not replace the owner's account-level control.
 
 ---
 
-*This repository serves as a public archive / documentation for the server structure and community.*
+*Last updated: December 2026*
